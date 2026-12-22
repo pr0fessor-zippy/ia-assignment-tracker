@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Class whiteboard</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav id="nav"></nav>
+<main id="app" hidden>
+<div id="tools">
+  <button data-tool="pen" class="on">Pen</button><button data-tool="erase">Eraser</button>
+  <input id="color" type="color" value="#111111" aria-label="Color"><span id="swatches"></span>
+  <label>Size <input id="size" type="range" min="2" max="60" value="5"></label>
+  <button id="undo">Undo</button><button id="clear">Clear canvas</button>
+  <label class="file">Add image<input id="img" type="file" accept="image/*" hidden></label>
+  <label class="file">Upload PDF<input id="pdf" type="file" accept="application/pdf" hidden></label>
+  <button id="nopdf">Remove PDF</button>
+  <span><button id="prev">Previous</button> <span id="pageno"></span> <button id="next">Next</button></span>
+  <span id="status" role="status"></span>
+</div>
+<div id="board"><canvas id="bg"></canvas><canvas id="ink"></canvas></div>
+</main>
+<script type="module" src="whiteboard.js"></script>
+</body>
+</html>

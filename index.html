@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Class assignments</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav id="nav"></nav>
+<main id="app" hidden>
+<h1>Assignments</h1>
+<form id="edit" class="panel" hidden>
+  <input name="title" placeholder="Title" maxlength="120" required>
+  <textarea name="desc" placeholder="Description or notes" maxlength="3000"></textarea>
+  <label>Due date <input name="due" type="date" required></label>
+  <div><button class="main">Save assignment</button> <button type="reset">Clear form</button></div>
+</form>
+<div id="list"></div>
+</main>
+<script type="module" src="assignments.js"></script>
+</body>
+</html>
